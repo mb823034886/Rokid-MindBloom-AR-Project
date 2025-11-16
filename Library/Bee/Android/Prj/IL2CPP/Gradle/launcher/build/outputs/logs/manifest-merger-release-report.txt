@@ -1,0 +1,286 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+MERGED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:2:1-75:12
+MERGED from [:textureloader:] /Users/mengshengwei/.gradle/caches/transforms-3/59abb7026b4da366f05df7b0f5eebd05/transformed/jetified-textureloader/AndroidManifest.xml:2:1-7:12
+MERGED from [:UxrAppTag:] /Users/mengshengwei/.gradle/caches/transforms-3/04365951c9aa0c53ff7b88819a238de1/transformed/jetified-UxrAppTag/AndroidManifest.xml:2:1-17:12
+MERGED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:2:1-50:12
+MERGED from [:unityLibrary:xrmanifest.androidlib] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/xrmanifest.androidlib/build/intermediates/merged_manifest/release/AndroidManifest.xml:2:1-12:12
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+	package
+		INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+		INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+		INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:70-116
+	android:versionCode
+		INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:1-5:12
+		INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:11-69
+	android:installLocation
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:2:117-157
+application
+ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:3-121
+MERGED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:27:5-73:19
+MERGED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:27:5-73:19
+MERGED from [:UxrAppTag:] /Users/mengshengwei/.gradle/caches/transforms-3/04365951c9aa0c53ff7b88819a238de1/transformed/jetified-UxrAppTag/AndroidManifest.xml:9:5-15:19
+MERGED from [:UxrAppTag:] /Users/mengshengwei/.gradle/caches/transforms-3/04365951c9aa0c53ff7b88819a238de1/transformed/jetified-UxrAppTag/AndroidManifest.xml:9:5-15:19
+MERGED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:31:5-48:19
+MERGED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:31:5-48:19
+MERGED from [:unityLibrary:xrmanifest.androidlib] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/xrmanifest.androidlib/build/intermediates/merged_manifest/release/AndroidManifest.xml:7:5-10:19
+MERGED from [:unityLibrary:xrmanifest.androidlib] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/xrmanifest.androidlib/build/intermediates/merged_manifest/release/AndroidManifest.xml:7:5-10:19
+	android:requestLegacyExternalStorage
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:31:18-61
+	android:extractNativeLibs
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:29:9-41
+	android:label
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:16-48
+	android:icon
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:49-80
+	android:banner
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:81-118
+	android:enableOnBackInvokedCallback
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:28:9-51
+	android:isGame
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:30:9-30
+supports-screens
+ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:3-163
+	android:largeScreens
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:78-105
+	android:smallScreens
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:21-48
+	android:normalScreens
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:49-77
+	android:xlargeScreens
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:106-134
+	android:anyDensity
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:135-160
+uses-sdk
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+MERGED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:6:5-44
+MERGED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:6:5-44
+MERGED from [:textureloader:] /Users/mengshengwei/.gradle/caches/transforms-3/59abb7026b4da366f05df7b0f5eebd05/transformed/jetified-textureloader/AndroidManifest.xml:5:5-44
+MERGED from [:textureloader:] /Users/mengshengwei/.gradle/caches/transforms-3/59abb7026b4da366f05df7b0f5eebd05/transformed/jetified-textureloader/AndroidManifest.xml:5:5-44
+MERGED from [:UxrAppTag:] /Users/mengshengwei/.gradle/caches/transforms-3/04365951c9aa0c53ff7b88819a238de1/transformed/jetified-UxrAppTag/AndroidManifest.xml:7:5-44
+MERGED from [:UxrAppTag:] /Users/mengshengwei/.gradle/caches/transforms-3/04365951c9aa0c53ff7b88819a238de1/transformed/jetified-UxrAppTag/AndroidManifest.xml:7:5-44
+MERGED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:6:5-44
+MERGED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:6:5-44
+MERGED from [:unityLibrary:xrmanifest.androidlib] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/xrmanifest.androidlib/build/intermediates/merged_manifest/release/AndroidManifest.xml:5:5-44
+MERGED from [:unityLibrary:xrmanifest.androidlib] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/xrmanifest.androidlib/build/intermediates/merged_manifest/release/AndroidManifest.xml:5:5-44
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+		INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+		ADDED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+		INJECTED from /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml
+uses-permission#android.permission.INTERNET
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:8:5-67
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:8:22-64
+uses-feature#0x00030000
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:10:5-54
+	android:glEsVersion
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:10:19-51
+uses-feature#android.hardware.vulkan.version
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:11:5-13:36
+	android:required
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:13:9-33
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:12:9-55
+uses-feature#android.hardware.sensor.accelerometer
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:14:5-16:36
+MERGED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:14:5-16:35
+MERGED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:14:5-16:35
+	android:required
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:16:9-33
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:15:9-61
+uses-feature#android.hardware.touchscreen
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:17:5-19:36
+	android:required
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:19:9-33
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:18:9-52
+uses-feature#android.hardware.touchscreen.multitouch
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:20:5-22:36
+	android:required
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:22:9-33
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:21:9-63
+uses-feature#android.hardware.touchscreen.multitouch.distinct
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:23:5-25:36
+	android:required
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:25:9-33
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:24:9-72
+meta-data#unity.splash-mode
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:31:9-33:33
+	android:value
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:33:13-30
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:32:13-45
+meta-data#unity.splash-enable
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:34:9-36:36
+	android:value
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:36:13-33
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:35:13-47
+meta-data#unity.launch-fullscreen
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:37:9-39:36
+	android:value
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:39:13-33
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:38:13-51
+meta-data#unity.render-outside-safearea
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:40:9-42:36
+	android:value
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:42:13-33
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:41:13-57
+meta-data#notch.config
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:43:9-45:50
+	android:value
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:45:13-47
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:44:13-40
+meta-data#unity.auto-report-fully-drawn
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:46:9-48:36
+	android:value
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:48:13-33
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:47:13-57
+activity#com.unity3d.player.UnityPlayerActivity
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:50:9-72:20
+MERGED from [:unityLibrary:xrmanifest.androidlib] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/xrmanifest.androidlib/build/intermediates/merged_manifest/release/AndroidManifest.xml:8:9-9:20
+MERGED from [:unityLibrary:xrmanifest.androidlib] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/xrmanifest.androidlib/build/intermediates/merged_manifest/release/AndroidManifest.xml:8:9-9:20
+	android:screenOrientation
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:57:13-49
+	android:launchMode
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:55:13-44
+	android:hardwareAccelerated
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:54:13-47
+	android:exported
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:53:13-36
+	android:resizeableActivity
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:56:13-47
+	android:configChanges
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:52:13-194
+	android:theme
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:58:13-54
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:51:13-66
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER+category:name:android.intent.category.LEANBACK_LAUNCHER
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:59:13-64:29
+category#android.intent.category.LAUNCHER
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:60:17-77
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:60:27-74
+category#android.intent.category.LEANBACK_LAUNCHER
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:61:17-86
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:61:27-83
+action#android.intent.action.MAIN
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:63:17-69
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:63:25-66
+meta-data#unityplayer.UnityActivity
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:66:13-68:40
+	android:value
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:68:17-37
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:67:17-57
+meta-data#notch_support
+ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:69:13-71:40
+	android:value
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:71:17-37
+	android:name
+		ADDED from [:unityLibrary] /Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/AndroidManifest.xml:70:17-45
+meta-data#rokid_uxr_sdk
+ADDED from [:UxrAppTag:] /Users/mengshengwei/.gradle/caches/transforms-3/04365951c9aa0c53ff7b88819a238de1/transformed/jetified-UxrAppTag/AndroidManifest.xml:12:9-14:36
+	android:value
+		ADDED from [:UxrAppTag:] /Users/mengshengwei/.gradle/caches/transforms-3/04365951c9aa0c53ff7b88819a238de1/transformed/jetified-UxrAppTag/AndroidManifest.xml:14:13-33
+	android:name
+		ADDED from [:UxrAppTag:] /Users/mengshengwei/.gradle/caches/transforms-3/04365951c9aa0c53ff7b88819a238de1/transformed/jetified-UxrAppTag/AndroidManifest.xml:13:13-41
+queries
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:9:5-11:15
+package#com.rokid.openxr.runtime
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:10:9-60
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:10:18-57
+uses-feature#android.hardware.sensor.gyroscope
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:17:5-19:35
+	android:required
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:19:9-32
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:18:9-57
+uses-feature#android.hardware.usb.host
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:20:5-62
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:20:19-59
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:22:5-80
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:22:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:23:5-81
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:23:22-78
+uses-permission#android.permission.CAMERA
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:24:5-65
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:24:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:25:5-71
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:25:22-68
+uses-permission#android.permission.VIBRATE
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:26:5-66
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:26:22-63
+uses-permission#android.permission.WRITE_SETTINGS
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:27:5-29:47
+	tools:ignore
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:29:9-44
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:28:9-57
+uses-library#com.rokid.sdk.st2.gesture
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:34:9-36:40
+	android:required
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:36:13-37
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:35:13-53
+meta-data#com.rokid.sdk
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:39:9-41:35
+	android:value
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:41:13-32
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:40:13-41
+meta-data#com.rokid.uxr.application.mode
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:42:9-44:34
+	android:value
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:44:13-31
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:43:13-58
+meta-data#android.allow_multiple_resumed_activities
+ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:45:9-47:36
+	android:value
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:47:13-33
+	android:name
+		ADDED from [:openxr_loader:] /Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/AndroidManifest.xml:46:13-69

@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "/Users/mengshengwei/.gradle/daemon/7.5.1/com.DefaultCompany.Myproject.launcher-merged_res-5:/mipmap-anydpi-v26_app_icon_round.xml.flat",
+        "source": "/Users/mengshengwei/.gradle/daemon/7.5.1/com.DefaultCompany.Myproject.launcher-main-6:/mipmap-anydpi-v26/app_icon_round.xml"
+    },
+    {
+        "merged": "/Users/mengshengwei/.gradle/daemon/7.5.1/com.DefaultCompany.Myproject.launcher-merged_res-5:/mipmap-anydpi-v26_app_icon.xml.flat",
+        "source": "/Users/mengshengwei/.gradle/daemon/7.5.1/com.DefaultCompany.Myproject.launcher-main-6:/mipmap-anydpi-v26/app_icon.xml"
+    },
+    {
+        "merged": "/Users/mengshengwei/.gradle/daemon/7.5.1/com.DefaultCompany.Myproject.launcher-merged_res-5:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "/Users/mengshengwei/.gradle/daemon/7.5.1/com.DefaultCompany.Myproject.launcher-main-6:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Users/mengshengwei/.gradle/daemon/7.5.1/com.DefaultCompany.Myproject.launcher-merged_res-5:/mipmap-mdpi_ic_launcher_background.png.flat",
+        "source": "/Users/mengshengwei/.gradle/daemon/7.5.1/com.DefaultCompany.Myproject.launcher-main-6:/mipmap-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.DefaultCompany.Myproject.launcher-merged_res-5:/drawable-xhdpi_app_banner.png.flat",
+        "source": "com.DefaultCompany.Myproject.launcher-main-6:/drawable-xhdpi/app_banner.png"
+    },
+    {
+        "merged": "/Users/mengshengwei/.gradle/daemon/7.5.1/com.DefaultCompany.Myproject.launcher-merged_res-5:/mipmap-mdpi_app_icon.png.flat",
+        "source": "/Users/mengshengwei/.gradle/daemon/7.5.1/com.DefaultCompany.Myproject.launcher-main-6:/mipmap-mdpi/app_icon.png"
+    }
+]

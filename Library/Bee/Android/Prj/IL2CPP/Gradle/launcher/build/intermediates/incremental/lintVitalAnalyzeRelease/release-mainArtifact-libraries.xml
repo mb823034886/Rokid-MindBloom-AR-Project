@@ -1,0 +1,71 @@
+<libraries>
+  <library
+      name="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle@@:unityLibrary::release"
+      jars="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/.transforms/4ac785d05cdfb2b2777241813cba5b50/transformed/out/jars/classes.jar:/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/.transforms/4ac785d05cdfb2b2777241813cba5b50/transformed/out/jars/libs/R.jar:/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/.transforms/4ac785d05cdfb2b2777241813cba5b50/transformed/out/jars/libs/unity-classes.jar"
+      resolved="Gradle:unityLibrary:unspecified"
+      folder="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/.transforms/4ac785d05cdfb2b2777241813cba5b50/transformed/out"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="__local_aars__:/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/libs/unity-classes.jar:unspecified@jar"
+      jars="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/libs/unity-classes.jar"
+      resolved="__local_aars__:/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/libs/unity-classes.jar:unspecified"/>
+  <library
+      name=":textureloader:@aar"
+      jars="/Users/mengshengwei/.gradle/caches/transforms-3/59abb7026b4da366f05df7b0f5eebd05/transformed/jetified-textureloader/jars/classes.jar"
+      resolved=":textureloader:"
+      folder="/Users/mengshengwei/.gradle/caches/transforms-3/59abb7026b4da366f05df7b0f5eebd05/transformed/jetified-textureloader"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name=":UxrAppTag:@aar"
+      jars="/Users/mengshengwei/.gradle/caches/transforms-3/04365951c9aa0c53ff7b88819a238de1/transformed/jetified-UxrAppTag/jars/classes.jar"
+      resolved=":UxrAppTag:"
+      folder="/Users/mengshengwei/.gradle/caches/transforms-3/04365951c9aa0c53ff7b88819a238de1/transformed/jetified-UxrAppTag"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name=":openxr_loader:@aar"
+      jars="/Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader/jars/classes.jar"
+      resolved=":openxr_loader:"
+      folder="/Users/mengshengwei/.gradle/caches/transforms-3/ce6e593f9945e63a6322b7f23b4e2073/transformed/jetified-openxr_loader"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle@@:unityLibrary:xrmanifest.androidlib::release"
+      jars="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/xrmanifest.androidlib/build/.transforms/c5cbe5e1d4b85b288bd222c0267ea05d/transformed/out/jars/classes.jar:/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/xrmanifest.androidlib/build/.transforms/c5cbe5e1d4b85b288bd222c0267ea05d/transformed/out/jars/libs/R.jar"
+      resolved="Gradle.unityLibrary:xrmanifest.androidlib:unspecified"
+      folder="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/xrmanifest.androidlib/build/.transforms/c5cbe5e1d4b85b288bd222c0267ea05d/transformed/out"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+</libraries>

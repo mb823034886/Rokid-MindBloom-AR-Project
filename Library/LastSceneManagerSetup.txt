@@ -1,0 +1,5 @@
+sceneSetups:
+- path: Assets/Samples/Rokid UXR SDK/3.0.3/UXR Sample/Scenes/uxr015-RKHandGrab.unity
+  isLoaded: 1
+  isActive: 1
+  isSubScene: 0

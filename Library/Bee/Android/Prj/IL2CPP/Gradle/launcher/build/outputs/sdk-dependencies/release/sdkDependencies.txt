@@ -1,0 +1,49 @@
+# List of SDK dependencies of this app, this information is also included in an encrypted form in the APK.
+# For more information visit: https://d.android.com/r/tools/dependency-metadata
+
+library {
+  maven_library {
+    artifactId: "textureloader"
+  }
+  digests {
+    sha256: "\321\306-S\247R>n\212\350l\346\350<b\2224\316Y\257\357R\267pv\201\r\277\344\225\277\350"
+  }
+}
+library {
+  maven_library {
+    artifactId: "UxrAppTag"
+  }
+  digests {
+    sha256: "_o\255\312\034\250:v\221\372K{\321W\tQUi\223\b\223\301\361\006@Y\225M#\367J\321"
+  }
+}
+library {
+  maven_library {
+    artifactId: "openxr_loader"
+  }
+  digests {
+    sha256: "\000\f\006\360\002V\303\230\017\275\346\320db\261\267\244\177\230\271-\364\374\360*\210b,\021\247\324\337"
+  }
+}
+library {
+  digests {
+    sha256: "\315o\264xw\177\342Q\245\224\367\377\227\367\212\300oT\311\217\327\246\324\260\223\376\'Nj\027\210\310"
+  }
+}
+module_dependencies {
+  module_name: "base"
+  dependency_index: 0
+  dependency_index: 1
+  dependency_index: 2
+  dependency_index: 3
+}
+repositories {
+  maven_repo {
+    url: "https://dl.google.com/dl/android/maven2/"
+  }
+}
+repositories {
+  maven_repo {
+    url: "https://repo.maven.apache.org/maven2/"
+  }
+}

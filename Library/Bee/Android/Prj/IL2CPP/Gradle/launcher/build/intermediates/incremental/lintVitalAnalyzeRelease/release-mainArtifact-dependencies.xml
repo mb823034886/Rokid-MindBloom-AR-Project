@@ -1,0 +1,29 @@
+<dependencies>
+  <compile
+      roots="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle@@:unityLibrary::release">
+    <dependency
+        name="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle@@:unityLibrary::release"
+        simpleName="Gradle:unityLibrary"/>
+  </compile>
+  <package
+      roots="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle@@:unityLibrary::release,__local_aars__:/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/libs/unity-classes.jar:unspecified@jar,:textureloader:@aar,:UxrAppTag:@aar,:openxr_loader:@aar,/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle@@:unityLibrary:xrmanifest.androidlib::release">
+    <dependency
+        name="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle@@:unityLibrary::release"
+        simpleName="Gradle:unityLibrary"/>
+    <dependency
+        name="__local_aars__:/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/libs/unity-classes.jar:unspecified@jar"
+        simpleName="__local_aars__:/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/libs/unity-classes.jar"/>
+    <dependency
+        name=":textureloader:@aar"
+        simpleName=":textureloader"/>
+    <dependency
+        name=":UxrAppTag:@aar"
+        simpleName=":UxrAppTag"/>
+    <dependency
+        name=":openxr_loader:@aar"
+        simpleName=":openxr_loader"/>
+    <dependency
+        name="/Users/mengshengwei/My project/Library/Bee/Android/Prj/IL2CPP/Gradle@@:unityLibrary:xrmanifest.androidlib::release"
+        simpleName="Gradle.unityLibrary:xrmanifest.androidlib"/>
+  </package>
+</dependencies>
